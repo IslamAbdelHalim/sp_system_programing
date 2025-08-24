@@ -6,6 +6,9 @@
 #ifndef HEADER
 #define HEADER
 
+#define BUFF_SIZE 1024
 #define COUNT 100
+
+char *get_input();
 
 #endif
